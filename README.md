@@ -3,13 +3,13 @@ Most days you will find me being a
 
 :snake: Pythonista hacking on and with the language every day
 
-:crab: Rustacean oxidizing bits for fun and profit
+:crab: Rustacean oxidizing bits for fun and function
 
-:crossed_swords: Command line warrior wielding bash `$_` and [@neovim](https://github.com/neovim/neovim)
+:crossed_swords: Command line warrior battling entropy with my [@neovim](https://github.com/neovim/neovim) Personal Development Environment
 
 :studio_microphone: Speaker and teacher of Open Source and Computers
 
-:computer: Engineer at [@ActiveState](https://github.com/ActiveState) as a Python specialist. I help them build better language cores and packages for a variety of programming ecosystems, Python among them
+:computer: Engineer [@Anaconda](https://github.com/anaconda) where I help them build safer Open Source
 
 
 ## You can find some of my Conference Talks here
